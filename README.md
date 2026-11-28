@@ -54,4 +54,8 @@ Site statik olarak yayınlanır.
 
 ## Lisans
 
-Kod için lisans henüz belirtilmedi. Yazı tipleri SIL Open Font License altında. Lisans metinleri `fonts/` klasöründe.
+Kod MIT lisansı ile yayınlanır, ayrıntılar `LICENSE` dosyasında.
+
+Kişisel içerik bu lisansın kapsamında değildir: özgeçmiş bilgileri, iletişim bilgileri, metinler ve profil çizimi. Bunları kopyalamak ya da yeniden kullanmak için izin gerekir.
+
+Yazı tipleri SIL Open Font License altında. Lisans metinleri `fonts/` klasöründe.
