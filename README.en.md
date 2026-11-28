@@ -45,6 +45,7 @@ Then visit `http://localhost:8000`.
 - Text lives in `index.html`. Every string is bilingual, written as `<span lang="tr">` and `<span lang="en">`. When you add new text, add both languages. The language switch shows one and hides the other.
 - Age is calculated from the birth date in the `BIRTH` constant in `src/main.ts`. Run `npm run build` after changing it.
 - Projects are in the `projeler` section of `index.html`. Each project is a card.
+- The email address and phone number are stored base64-encoded in `src/main.ts`, so the HTML contains no plain-text contact details. To change them, encode the new value with `printf 'address@example.com' | base64` and put it in the `CONTACT` constant.
 - Run `npm run build` after any change to `src/main.ts`, because the browser loads `js/main.js`.
 
 ## Deployment

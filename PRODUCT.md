@@ -49,7 +49,7 @@ The user is not currently employed by a formal company. Copy must not imply a cu
 ## Evidence on Hand
 
 - Birth date: 29 November 2003. Age is 22 today and turns 23 tomorrow.
-- Contact: email [REDACTED-EMAIL]. Phone [REDACTED-PHONE]. LinkedIn https://www.linkedin.com/in/naz%C4%B1m-pala-3412452ba/. GitHub https://github.com/GalaxySal.
+- Contact: email and phone are kept out of the repository. src/main.ts renders them from encoded values. LinkedIn https://www.linkedin.com/in/naz%C4%B1m-pala-3412452ba/. GitHub https://github.com/GalaxySal.
 - Location: Aliağa, İzmir, postal code 35800.
 - Education: Aliağa Mesleki ve Teknik Anadolu Lisesi, 2022 (Büro Yönetimi Alanı, Yönetici Sekreterliği dalı). Helvacı Ortaokulu, 2018. Helvacı İlkokulu, 2014.
 - Work experience:

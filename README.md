@@ -45,6 +45,7 @@ Ardından `http://localhost:8000` adresine gidin.
 - Metinler `index.html` içinde. Her metin iki dilde yazılır: `<span lang="tr">` ve `<span lang="en">`. Yeni metin eklerken iki dili de ekleyin, dil seçimi bu iki etiketi gösterip gizleyerek çalışır.
 - Yaş, doğum tarihinden hesaplanır. Tarih `src/main.ts` içindeki `BIRTH` sabitinde. Değiştirirseniz `npm run build` çalıştırın.
 - Projeler `index.html` içindeki `projeler` bölümünde. Her proje bir kart.
+- E-posta ve telefon `src/main.ts` içinde base64 ile kodlanmış tutulur, HTML'de düz metin yoktur. Değiştirmek için yeni değeri `printf 'adres@ornek.com' | base64` ile kodlayıp `CONTACT` sabitine yazın.
 - `src/main.ts` her değişiklikten sonra derlenmeli, çünkü tarayıcı `js/main.js` dosyasını çalıştırır.
 
 ## Dağıtım

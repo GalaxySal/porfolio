@@ -3,6 +3,11 @@ type Language = "tr" | "en";
 const LANGUAGE_KEY = "portfolio-language";
 const BIRTH = { year: 2003, monthIndex: 10, day: 29 };
 
+const CONTACT = {
+  email: "bmF6aW1wYWxhNTE3MEBnbWFpbC5jb20=",
+  phone: "KzkwIDUwNyA2NzUgMDkgMzI=",
+};
+
 function isLanguage(value: string | null | undefined): value is Language {
   return value === "tr" || value === "en";
 }
@@ -30,6 +35,23 @@ function renderDynamicText(): void {
   });
   forEachElement("[data-year]", (element) => {
     element.textContent = year;
+  });
+}
+
+function renderContacts(): void {
+  const email = window.atob(CONTACT.email);
+  const phone = window.atob(CONTACT.phone);
+  forEachElement("[data-email]", (element) => {
+    element.textContent = email;
+  });
+  forEachElement("[data-phone]", (element) => {
+    element.textContent = phone;
+  });
+  forEachElement("[data-email-link]", (element) => {
+    if (element instanceof HTMLAnchorElement) element.href = `mailto:${email}`;
+  });
+  forEachElement("[data-phone-link]", (element) => {
+    if (element instanceof HTMLAnchorElement) element.href = `tel:${phone.replace(/\s/g, "")}`;
   });
 }
 
@@ -105,6 +127,7 @@ function highlightCurrentSection(): void {
 
 function init(): void {
   renderDynamicText();
+  renderContacts();
   bindLanguageButtons();
   setLanguage(readStoredLanguage());
   highlightCurrentSection();
