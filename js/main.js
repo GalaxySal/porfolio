@@ -2,7 +2,8 @@
 const LANGUAGE_KEY = "portfolio-language";
 const BIRTH = { year: 2003, monthIndex: 10, day: 29 };
 const CONTACT = {
-    email: "bmF6aW1wYWxhNTE3MEBnbWFpbC5jb20=",
+    email: "Z2FsYXh5QGFueXNvbGEuY29t",
+    personalEmail: "bmF6aW1wYWxhNTE3MEBnbWFpbC5jb20=",
     phone: "KzkwIDUwNyA2NzUgMDkgMzI=",
 };
 function isLanguage(value) {
@@ -33,9 +34,13 @@ function renderDynamicText() {
 }
 function renderContacts() {
     const email = window.atob(CONTACT.email);
+    const personalEmail = window.atob(CONTACT.personalEmail);
     const phone = window.atob(CONTACT.phone);
     forEachElement("[data-email]", (element) => {
         element.textContent = email;
+    });
+    forEachElement("[data-personal-email]", (element) => {
+        element.textContent = personalEmail;
     });
     forEachElement("[data-phone]", (element) => {
         element.textContent = phone;
@@ -43,6 +48,10 @@ function renderContacts() {
     forEachElement("[data-email-link]", (element) => {
         if (element instanceof HTMLAnchorElement)
             element.href = `mailto:${email}`;
+    });
+    forEachElement("[data-personal-email-link]", (element) => {
+        if (element instanceof HTMLAnchorElement)
+            element.href = `mailto:${personalEmail}`;
     });
     forEachElement("[data-phone-link]", (element) => {
         if (element instanceof HTMLAnchorElement)
