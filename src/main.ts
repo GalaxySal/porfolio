@@ -1,0 +1,113 @@
+type Language = "tr" | "en";
+
+const LANGUAGE_KEY = "portfolio-language";
+const BIRTH = { year: 2003, monthIndex: 10, day: 29 };
+
+function isLanguage(value: string | null | undefined): value is Language {
+  return value === "tr" || value === "en";
+}
+
+function ageOn(today: Date): number {
+  const age = today.getFullYear() - BIRTH.year;
+  const beforeBirthday =
+    today.getMonth() < BIRTH.monthIndex ||
+    (today.getMonth() === BIRTH.monthIndex && today.getDate() < BIRTH.day);
+  return beforeBirthday ? age - 1 : age;
+}
+
+function forEachElement(selector: string, callback: (element: HTMLElement) => void): void {
+  document.querySelectorAll(selector).forEach((node) => {
+    if (node instanceof HTMLElement) callback(node);
+  });
+}
+
+function renderDynamicText(): void {
+  const today = new Date();
+  const age = String(ageOn(today));
+  const year = String(today.getFullYear());
+  forEachElement("[data-age]", (element) => {
+    element.textContent = age;
+  });
+  forEachElement("[data-year]", (element) => {
+    element.textContent = year;
+  });
+}
+
+function setLanguage(language: Language): void {
+  document.documentElement.lang = language;
+  document.documentElement.dataset.lang = language;
+  document.querySelectorAll("[data-set-lang]").forEach((node) => {
+    if (node instanceof HTMLButtonElement) {
+      node.setAttribute("aria-pressed", String(node.dataset.setLang === language));
+    }
+  });
+  try {
+    window.localStorage.setItem(LANGUAGE_KEY, language);
+  } catch {
+    // Storage can be blocked; the choice then applies to this visit only.
+  }
+}
+
+function readStoredLanguage(): Language {
+  try {
+    const stored = window.localStorage.getItem(LANGUAGE_KEY);
+    if (isLanguage(stored)) return stored;
+  } catch {
+    // Storage can be blocked; the default language applies.
+  }
+  return "tr";
+}
+
+function bindLanguageButtons(): void {
+  document.querySelectorAll("[data-set-lang]").forEach((node) => {
+    if (!(node instanceof HTMLButtonElement)) return;
+    node.addEventListener("click", () => {
+      const next = node.dataset.setLang;
+      if (isLanguage(next)) setLanguage(next);
+    });
+  });
+}
+
+function centerTab(tab: HTMLAnchorElement): void {
+  const strip = tab.closest("ul");
+  if (!(strip instanceof HTMLElement)) return;
+  const offset = tab.getBoundingClientRect().left - strip.getBoundingClientRect().left;
+  const left = strip.scrollLeft + offset - (strip.clientWidth - tab.offsetWidth) / 2;
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  strip.scrollTo({ left, behavior: reduceMotion ? "auto" : "smooth" });
+}
+
+function highlightCurrentSection(): void {
+  const tabs: HTMLAnchorElement[] = [];
+  document.querySelectorAll("[data-tab]").forEach((node) => {
+    if (node instanceof HTMLAnchorElement) tabs.push(node);
+  });
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        tabs.forEach((tab) => {
+          if (tab.getAttribute("href") === `#${entry.target.id}`) {
+            tab.setAttribute("aria-current", "true");
+            centerTab(tab);
+          } else {
+            tab.removeAttribute("aria-current");
+          }
+        });
+      });
+    },
+    { rootMargin: "-45% 0px -50% 0px" }
+  );
+
+  forEachElement("main section[id]", (section) => observer.observe(section));
+}
+
+function init(): void {
+  renderDynamicText();
+  bindLanguageButtons();
+  setLanguage(readStoredLanguage());
+  highlightCurrentSection();
+}
+
+init();

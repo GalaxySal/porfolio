@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T19:23:59.000Z",
+  "title": "Design System: Nazım Pala Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Page Field Grey",
+        "canonical": "oklch(92.7% 0.004 106.5)",
+        "tonalRampSource": "synthesized in OKLCH from the canonical hue; not a project-defined scale",
+        "tonalRamp": [
+          "oklch(15.0% 0.001 106.5)",
+          "oklch(26.4% 0.002 106.5)",
+          "oklch(37.9% 0.003 106.5)",
+          "oklch(49.3% 0.004 106.5)",
+          "oklch(60.7% 0.003 106.5)",
+          "oklch(72.1% 0.002 106.5)",
+          "oklch(83.6% 0.001 106.5)",
+          "oklch(95.0% 0.000 106.5)"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Typed Sheet Ivory",
+        "canonical": "oklch(97.9% 0.007 97.4)",
+        "tonalRampSource": "synthesized in OKLCH from the canonical hue; not a project-defined scale",
+        "tonalRamp": [
+          "oklch(15.0% 0.002 97.4)",
+          "oklch(26.4% 0.004 97.4)",
+          "oklch(37.9% 0.005 97.4)",
+          "oklch(49.3% 0.007 97.4)",
+          "oklch(60.7% 0.005 97.4)",
+          "oklch(72.1% 0.004 97.4)",
+          "oklch(83.6% 0.002 97.4)",
+          "oklch(95.0% 0.001 97.4)"
+        ]
+      },
+      "tab": {
+        "role": "neutral",
+        "displayName": "Folder Tab Stone",
+        "canonical": "oklch(87.7% 0.021 88.7)",
+        "tonalRampSource": "synthesized in OKLCH from the canonical hue; not a project-defined scale",
+        "tonalRamp": [
+          "oklch(15.0% 0.006 88.7)",
+          "oklch(26.4% 0.011 88.7)",
+          "oklch(37.9% 0.016 88.7)",
+          "oklch(49.3% 0.021 88.7)",
+          "oklch(60.7% 0.017 88.7)",
+          "oklch(72.1% 0.012 88.7)",
+          "oklch(83.6% 0.007 88.7)",
+          "oklch(95.0% 0.002 88.7)"
+        ]
+      },
+      "kraft": {
+        "role": "neutral",
+        "displayName": "Kraft Cover Board",
+        "canonical": "oklch(82.5% 0.059 83.9)",
+        "tonalRampSource": "synthesized in OKLCH from the canonical hue; not a project-defined scale",
+        "tonalRamp": [
+          "oklch(15.0% 0.018 83.9)",
+          "oklch(26.4% 0.031 83.9)",
+          "oklch(37.9% 0.045 83.9)",
+          "oklch(49.3% 0.059 83.9)",
+          "oklch(60.7% 0.047 83.9)",
+          "oklch(72.1% 0.033 83.9)",
+          "oklch(83.6% 0.020 83.9)",
+          "oklch(95.0% 0.006 83.9)"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Navy Ink",
+        "canonical": "oklch(29.0% 0.052 262.1)",
+        "tonalRampSource": "synthesized in OKLCH from the canonical hue; not a project-defined scale",
+        "tonalRamp": [
+          "oklch(15.0% 0.015 262.1)",
+          "oklch(26.4% 0.027 262.1)",
+          "oklch(37.9% 0.039 262.1)",
+          "oklch(49.3% 0.051 262.1)",
+          "oklch(60.7% 0.041 262.1)",
+          "oklch(72.1% 0.029 262.1)",
+          "oklch(83.6% 0.017 262.1)",
+          "oklch(95.0% 0.005 262.1)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Faded Navy Ink",
+        "canonical": "oklch(40.4% 0.048 267.1)",
+        "tonalRampSource": "synthesized in OKLCH from the canonical hue; not a project-defined scale",
+        "tonalRamp": [
+          "oklch(15.0% 0.014 267.1)",
+          "oklch(26.4% 0.025 267.1)",
+          "oklch(37.9% 0.036 267.1)",
+          "oklch(49.3% 0.047 267.1)",
+          "oklch(60.7% 0.038 267.1)",
+          "oklch(72.1% 0.027 267.1)",
+          "oklch(83.6% 0.016 267.1)",
+          "oklch(95.0% 0.005 267.1)"
+        ]
+      },
+      "stamp": {
+        "role": "secondary",
+        "displayName": "Stamp Oxblood",
+        "canonical": "oklch(44.0% 0.138 29.4)",
+        "tonalRampSource": "synthesized in OKLCH from the canonical hue; not a project-defined scale",
+        "tonalRamp": [
+          "oklch(15.0% 0.041 29.4)",
+          "oklch(26.4% 0.073 29.4)",
+          "oklch(37.9% 0.104 29.4)",
+          "oklch(49.3% 0.136 29.4)",
+          "oklch(60.7% 0.108 29.4)",
+          "oklch(72.1% 0.077 29.4)",
+          "oklch(83.6% 0.045 29.4)",
+          "oklch(95.0% 0.014 29.4)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Ink Rule (navy ink at 22% alpha)",
+        "canonical": "oklch(29.0% 0.052 262.1 / 0.22)",
+        "tonalRampSource": "synthesized in OKLCH from the ink hue; the token is translucent, so this ramp is the ink ramp and not an alpha scale",
+        "tonalRamp": [
+          "oklch(15.0% 0.015 262.1)",
+          "oklch(26.4% 0.027 262.1)",
+          "oklch(37.9% 0.039 262.1)",
+          "oklch(49.3% 0.051 262.1)",
+          "oklch(60.7% 0.041 262.1)",
+          "oklch(72.1% 0.029 262.1)",
+          "oklch(83.6% 0.017 262.1)",
+          "oklch(95.0% 0.005 262.1)"
+        ]
+      },
+      "figure": {
+        "role": "neutral",
+        "displayName": "Figure Fill",
+        "canonical": "oklch(92.7% 0.028 86.6)",
+        "tonalRampSource": "synthesized in OKLCH from the canonical hue; not a project-defined scale",
+        "tonalRamp": [
+          "oklch(15.0% 0.008 86.6)",
+          "oklch(26.4% 0.015 86.6)",
+          "oklch(37.9% 0.022 86.6)",
+          "oklch(49.3% 0.028 86.6)",
+          "oklch(60.7% 0.023 86.6)",
+          "oklch(72.1% 0.016 86.6)",
+          "oklch(83.6% 0.010 86.6)",
+          "oklch(95.0% 0.003 86.6)"
+        ]
+      },
+      "logo-ground": {
+        "role": "neutral",
+        "displayName": "Logo Ground",
+        "canonical": "oklch(98.0% 0.010 87.5)",
+        "tonalRampSource": "synthesized in OKLCH from the canonical hue; not a project-defined scale",
+        "tonalRamp": [
+          "oklch(15.0% 0.003 87.5)",
+          "oklch(26.4% 0.005 87.5)",
+          "oklch(37.9% 0.007 87.5)",
+          "oklch(49.3% 0.010 87.5)",
+          "oklch(60.7% 0.008 87.5)",
+          "oklch(72.1% 0.005 87.5)",
+          "oklch(83.6% 0.003 87.5)",
+          "oklch(95.0% 0.001 87.5)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name on the cover only, at display size."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles in each sheet head."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Record and project entry titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text and record detail, set in the serif."
+      },
+      "label": {
+        "displayName": "Typed Label",
+        "purpose": "Uppercase mono field labels, contact labels, the photo caption and the stamp."
+      }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "760px",
+        "query": "(max-width: 760px)"
+      },
+      {
+        "name": "wide",
+        "value": "761px",
+        "query": "(min-width: 761px)"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Cover Action",
+      "kind": "button",
+      "refersTo": "cover-action",
+      "description": "The one primary action on the cover: an ink email button that turns stamp red on hover.",
+      "html": "<a class=\"ds-cover-action\" href=\"#\">Send an email</a>",
+      "css": ".ds-cover-action { display: inline-block; font-family: var(--display, 'Newsreader', Georgia, serif); font-size: 1.1rem; font-weight: 600; color: var(--paper, #e7e7e4); background: var(--ink, #1d2b45); border: 2px solid var(--ink, #1d2b45); padding: 0.6rem 1.3rem; text-decoration: none; } .ds-cover-action:hover { background: var(--stamp, #8f2a20); border-color: var(--stamp, #8f2a20); } .ds-cover-action:focus-visible { outline: 3px solid var(--stamp, #8f2a20); outline-offset: 3px; }"
+    },
+    {
+      "name": "Tab",
+      "kind": "nav",
+      "refersTo": "tab",
+      "description": "A folder tab for a section; the open tab (aria-current=true) takes the sheet fill and an ink outline.",
+      "html": "<nav class=\"ds-tabs\" aria-label=\"Sections\"><a class=\"ds-tab\" href=\"#one\">Education</a><a class=\"ds-tab\" href=\"#two\" aria-current=\"true\">Experience</a></nav>",
+      "css": ".ds-tabs { position: sticky; top: 0; z-index: 10; display: flex; gap: 0.25rem; overflow-x: auto; background: var(--paper, #e7e7e4); box-shadow: inset 0 -1px 0 var(--ink, #1d2b45); } .ds-tab { display: block; white-space: nowrap; padding: 0.6rem 1rem 0.5rem; font-family: var(--display, 'Newsreader', Georgia, serif); font-size: 1rem; color: var(--ink-soft, #3d4863); text-decoration: none; background: var(--tab, #dcd6c7); border: 1px solid var(--rule, rgba(29, 43, 69, 0.22)); border-bottom: 0; border-radius: 8px 8px 0 0; } .ds-tab:hover { color: var(--ink, #1d2b45); } .ds-tab[aria-current='true'] { color: var(--ink, #1d2b45); background: var(--sheet, #f9f8f3); border-color: var(--ink, #1d2b45); } .ds-tab:focus-visible { outline: 3px solid var(--stamp, #8f2a20); outline-offset: 3px; } @media (max-width: 760px) { .ds-tab { padding: 0.5rem 0.8rem 0.4rem; font-size: 0.95rem; } }"
+    },
+    {
+      "name": "Contact Row",
+      "kind": "custom",
+      "refersTo": "contact-row",
+      "description": "One contact entry: a line icon, a mono label and a serif value, separated by rules.",
+      "html": "<ul class=\"ds-contact\"><li><a class=\"ds-contact-row\" href=\"mailto:name@example.com\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"1.5\"/><path d=\"M3.5 6.5 12 13l8.5-6.5\"/></svg><span><span class=\"ds-label\">Email</span><span class=\"ds-value\">name@example.com</span></span></a></li></ul>",
+      "css": ".ds-contact { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule, rgba(29, 43, 69, 0.22)); } .ds-contact li { border-bottom: 1px solid var(--rule, rgba(29, 43, 69, 0.22)); } .ds-contact-row { display: grid; grid-template-columns: 2.5rem 1fr; align-items: center; gap: 1rem; padding: 1rem 0; color: var(--ink, #1d2b45); text-decoration: none; } .ds-contact-row svg { width: 1.5rem; height: 1.5rem; fill: none; stroke: var(--ink, #1d2b45); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; } .ds-contact-row:hover .ds-value { text-decoration: underline; text-underline-offset: 4px; } .ds-contact-row:focus-visible { outline: 3px solid var(--stamp, #8f2a20); outline-offset: 3px; } .ds-label { display: block; font-family: var(--mono, 'IBM Plex Mono', ui-monospace, monospace); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft, #3d4863); } .ds-value { display: block; font-family: var(--display, 'Newsreader', Georgia, serif); font-size: 1.15rem; overflow-wrap: anywhere; }"
+    },
+    {
+      "name": "Record Row",
+      "kind": "custom",
+      "refersTo": "record-row",
+      "description": "A typed record: a mono date column beside a serif title and detail, separated by dashed rules.",
+      "html": "<ol class=\"ds-records\"><li class=\"ds-record\"><p class=\"ds-record-date\">2022</p><div><h3>Record title</h3><p>Record detail</p></div></li><li class=\"ds-record\"><p class=\"ds-record-date\">2018</p><div><h3>Record title</h3><p>Record detail</p></div></li></ol>",
+      "css": ".ds-records { list-style: none; margin: 0; padding: 0; } .ds-record { display: grid; grid-template-columns: minmax(11rem, 16rem) 1fr; gap: 1.5rem; padding: 1.25rem 0; border-bottom: 1px dashed var(--rule, rgba(29, 43, 69, 0.22)); } .ds-record:first-child { padding-top: 0; } .ds-record:last-child { border-bottom: 0; } .ds-record p { margin: 0; } .ds-record-date { padding-top: 0.3rem; font-family: var(--mono, 'IBM Plex Mono', ui-monospace, monospace); font-size: 0.85rem; color: var(--ink-soft, #3d4863); } .ds-record h3 { margin: 0 0 0.35rem; font-family: var(--display, 'Newsreader', Georgia, serif); font-size: 1.4rem; font-weight: 400; line-height: 1.1; color: var(--ink, #1d2b45); } @media (max-width: 760px) { .ds-record { grid-template-columns: 1fr; gap: 0.4rem; } .ds-record-date { padding-top: 0; } }"
+    },
+    {
+      "name": "Project Card",
+      "kind": "card",
+      "refersTo": "project-card",
+      "description": "A project entry under a 3px ink edge: serif title, description, small mono stack chips and a link.",
+      "html": "<article class=\"ds-project\"><h3>Project name</h3><p>One-line description of the project.</p><ul class=\"ds-chip-small\"><li>TypeScript</li><li>Tauri</li></ul><a class=\"ds-project-link\" href=\"#\">View on GitHub</a></article>",
+      "css": ".ds-project { display: flex; flex-direction: column; gap: 0.75rem; margin: 0; padding-top: 1rem; border-top: 3px solid var(--ink, #1d2b45); } .ds-project h3 { margin: 0; font-family: var(--display, 'Newsreader', Georgia, serif); font-size: 1.55rem; font-weight: 400; line-height: 1.1; color: var(--ink, #1d2b45); } .ds-project p { margin: 0; flex: 1; } .ds-chip-small { display: flex; flex-wrap: wrap; gap: 0.6rem; list-style: none; margin: 0; padding: 0; } .ds-chip-small li { padding: 0.2rem 0.5rem; border: 1px solid var(--rule, rgba(29, 43, 69, 0.22)); font-family: var(--mono, 'IBM Plex Mono', ui-monospace, monospace); font-size: 0.75rem; letter-spacing: 0.04em; } .ds-project-link { align-self: flex-start; font-family: var(--display, 'Newsreader', Georgia, serif); font-size: 1rem; font-weight: 600; color: inherit; text-underline-offset: 4px; } .ds-project-link:focus-visible { outline: 3px solid var(--stamp, #8f2a20); outline-offset: 3px; }"
+    },
+    {
+      "name": "Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "A standard static tag: 1px ink outline on the page-field fill, serif text.",
+      "html": "<ul class=\"ds-chips\"><li>Adobe Photoshop</li><li>Canva</li></ul>",
+      "css": ".ds-chips { display: flex; flex-wrap: wrap; gap: 0.6rem; list-style: none; margin: 0; padding: 0; } .ds-chips li { padding: 0.45rem 0.85rem; border: 1px solid var(--ink, #1d2b45); background: var(--paper, #e7e7e4); font-family: var(--display, 'Newsreader', Georgia, serif); font-size: 1rem; color: var(--ink, #1d2b45); }"
+    },
+    {
+      "name": "Stamp",
+      "kind": "custom",
+      "refersTo": "stamp",
+      "description": "The cover's file stamp: a kraft-ground, rotated, outlined mono label in stamp red.",
+      "html": "<p class=\"ds-stamp\">Personal file</p>",
+      "css": ".ds-stamp { display: inline-block; margin: 0; padding: 0.35rem 0.7rem; border: 2px solid var(--stamp, #8f2a20); color: var(--stamp, #8f2a20); background: var(--kraft, #d8c39a); font-family: var(--mono, 'IBM Plex Mono', ui-monospace, monospace); font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; transform: rotate(-2deg); }"
+    },
+    {
+      "name": "Profile Box",
+      "kind": "custom",
+      "refersTo": "profile-box",
+      "description": "The cover's profile panel: a 4:5 sheet holding the drawn figure and a mono caption that names it a drawing.",
+      "html": "<div class=\"ds-photo\" role=\"img\" aria-label=\"Drawing in place of a photo\"><svg viewBox=\"0 0 160 200\" aria-hidden=\"true\" focusable=\"false\"><circle class=\"ds-figure\" cx=\"80\" cy=\"72\" r=\"32\"/><path class=\"ds-figure\" d=\"M26 196 C26 146 48 118 80 118 C112 118 134 146 134 196 Z\"/></svg><p class=\"ds-caption\">Drawing in place of a photo</p></div>",
+      "css": ".ds-photo { display: flex; flex-direction: column; margin: 0; padding: 1rem; aspect-ratio: 4 / 5; background: var(--sheet, #f9f8f3); border: 2px solid var(--ink, #1d2b45); } .ds-photo svg { flex: 1; width: 100%; min-height: 0; } .ds-figure { fill: var(--figure, #efe6d2); stroke: var(--ink, #1d2b45); stroke-width: 2.5; stroke-linejoin: round; } .ds-caption { margin: 0.75rem 0 0; font-family: var(--mono, 'IBM Plex Mono', ui-monospace, monospace); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft, #3d4863); text-align: center; } @media (max-width: 760px) { .ds-photo { padding: 0.6rem; } .ds-caption { margin-top: 0.5rem; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "A personnel file",
+    "overview": "The page is laid out as a personnel file. The cover comes first and names the person: a kraft board with a drawn figure in a profile box, the name at display size, three field rows, and one email button. Each section is an off-white sheet under a folder tab. Information is set as dated records: a mono date column on the left, a serif title and detail on the right, with dashed rules between entries.\n\nNot used: photographs (a drawn figure stands in for the person), hero images over card grids, icon libraries (every icon is inline SVG), shadows, gradients and blur.",
+    "keyCharacteristics": [
+      "Kraft cover over a grey page field; each section is an off-white sheet.",
+      "Navy ink for text, rules and the primary action.",
+      "Stamp red for three uses only: the cover stamp, the email button on hover, and keyboard focus.",
+      "Folder tabs with 8px top corners; the open tab takes the sheet fill.",
+      "Newsreader for text; IBM Plex Mono for labels, dates and the stamp.",
+      "No shadows, gradients or blur. Depth comes from color and rules."
+    ],
+    "rules": [],
+    "dos": [
+      "Do set field names in the mono label role above their values, as the field rows and contact rows do.",
+      "Do keep the stamp red to its three uses: the stamp, the email button on hover, and keyboard focus.",
+      "Do use navy ink for text and the primary action, and Faded Navy Ink only for labels, dates, captions and closed tabs.",
+      "Do draw icons as inline stroke SVG at 1.5rem, as the contact rows do.",
+      "Do make both language strings fit the same slot, since the language switch only hides one of them.",
+      "Do keep corners square. The 8px top radius belongs to tabs."
+    ],
+    "donts": [
+      "Don't add a photograph. The person is a drawn figure, as PRODUCT.md requires.",
+      "Don't add an icon library or icon font. Icons are inline SVG.",
+      "Don't set headings, names or record titles in mono or in capitals.",
+      "Don't use stamp red outside the stamp, the email button's hover, and keyboard focus.",
+      "Don't put kraft on a sheet. Kraft is the cover's board and the stamp's ground.",
+      "Don't round the cover, the sheets, the chips, the profile box or the stamp.",
+      "Don't italicize. Only the roman faces are loaded.",
+      "Don't add shadows. Depth is color and rule."
+    ]
+  }
+}
