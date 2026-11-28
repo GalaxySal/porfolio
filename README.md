@@ -1,5 +1,7 @@
 # Nazım Pala · Kişisel portfolyo
 
+[English](README.en.md)
+
 Bir personel dosyası gibi açılan kişisel portfolyo sitesi: kraft kapak, sekmeler ve belge bölümleri. Türkçe ve İngilizce.
 
 ## Teknoloji
